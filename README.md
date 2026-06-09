@@ -1,0 +1,1 @@
+This script migrates all the repos from gitlab to github. 
